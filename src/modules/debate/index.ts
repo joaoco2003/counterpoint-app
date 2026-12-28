@@ -1,0 +1,25 @@
+export {
+  claimForEvaluation,
+  countDebates,
+  createDebate,
+  endDebate,
+  getDebate,
+  listDebates,
+  retryOpponentReply,
+  sendUserMessage,
+  setEvaluationStatus,
+  type DebateRow,
+  type DebateWithMessages,
+  type MessageRow,
+} from "./service";
+export {
+  DebateError,
+  MAX_MESSAGE_CHARS,
+  MAX_OPINION_CHARS,
+  MAX_USER_MESSAGES,
+  MIN_USER_MESSAGES_FOR_REVIEW,
+  NewDebateSchema,
+  OpinionSchema,
+  type DebateErrorCode,
+  type NewDebateInput,
+} from "./rules";
